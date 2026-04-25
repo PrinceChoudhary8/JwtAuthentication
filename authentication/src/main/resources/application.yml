@@ -1,0 +1,36 @@
+server:
+  port: 8081
+
+app:
+  jwt:
+    secret: ${JWT_SECRET:1qwgheiwfhHUIUWRWGUE329852cEWRGAFSEFHQCIT#@IT%YY(%jkgwfuggcu89378367282398hvjdsvdscdigsguow*&^%%$$##djhvuxb723x12gf4heye7FSEKEN4GIEODJDBDGFJSJDSHSHSH)}
+
+
+spring:
+  application:
+    name: authentication
+
+
+
+
+  datasource:
+     url: jdbc:mysql://localhost:3306/Jwtautnetication
+     username: root
+     password: Raja@123
+
+
+
+  jpa:
+    generate-ddl: true
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+  
+
+
+api: 
+  key: ${api_keycls}
+  url: https://api.nasa.gov/planetary/apod
+
+
+
